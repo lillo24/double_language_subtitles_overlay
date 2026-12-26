@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Double Language Subtitles",
+  "version": "0.2.0",
+  "action": {
+    "default_title": "Open local player"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
